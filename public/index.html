@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Demo Client Website</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/">Northstar Studio</a>
+      <nav aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Client demo page</p>
+          <h1>Growth systems for service teams.</h1>
+          <p>
+            This mock website shows how your configurable assistant can sit on
+            a client's page, answer questions, and feel native to their brand.
+          </p>
+          <a class="primary-link" href="#contact">Book a consult</a>
+        </div>
+        <img src="/assets/client-hero.png" alt="Dashboard preview for a service business" />
+      </section>
+
+      <section id="services" class="section">
+        <h2>What clients can ask</h2>
+        <div class="feature-grid">
+          <article>
+            <h3>Services</h3>
+            <p>Explain packages, timelines, pricing ranges, and next steps.</p>
+          </article>
+          <article>
+            <h3>Support</h3>
+            <p>Use the knowledge folder to answer FAQs and policy questions.</p>
+          </article>
+          <article>
+            <h3>Lead capture</h3>
+            <p>Guide visitors toward booking, email signup, or a handoff.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="work" class="section split">
+        <div>
+          <h2>Built to match the site</h2>
+          <p>
+            The widget is intentionally compact, brandable, and easy to demo.
+            Swap colors, copy, and the bot rules in config.yaml for each client.
+          </p>
+        </div>
+        <div class="metric-panel" aria-label="Example performance metrics">
+          <span>42%</span>
+          <p>fewer repetitive intake questions after adding guided chat.</p>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-band">
+        <h2>Ready for a walkthrough?</h2>
+        <p>Open the chat bubble and ask about services, pricing, or booking.</p>
+      </section>
+    </main>
+
+    <section class="chat-widget" aria-label="Website chat demo">
+      <button class="chat-launcher" id="chatLauncher" type="button" aria-label="Open chat">
+        <span></span>
+      </button>
+
+      <div class="chat-panel" id="chatPanel" hidden>
+        <header class="chat-header">
+          <div>
+            <strong>Aria</strong>
+            <small>Website assistant</small>
+          </div>
+          <button id="resetChat" type="button">Reset</button>
+        </header>
+        <div class="messages" id="messages" aria-live="polite">
+          <div class="message assistant">
+            Hi, I am Aria. Ask me what this assistant can do on a client website.
+          </div>
+        </div>
+        <form class="chat-form" id="chatForm">
+          <input
+            id="chatInput"
+            name="message"
+            type="text"
+            autocomplete="off"
+            placeholder="Type a question..."
+            aria-label="Message"
+          />
+          <button type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+
+    <script src="/widget.js"></script>
+  </body>
+</html>
